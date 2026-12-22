@@ -1,6 +1,6 @@
-## Gemma 3:4B NV - Text-only Inference
+## Gemma3:4B NV - Text-only Inference Model
 
-NV stands for No Vision. A text-only Ollama package of Google's Gemma 3:4B model. 
+NV stands for No Vision. A text-only Ollama package of Google's Gemma3:4B model. 
 
 ## What is this?
 
@@ -37,8 +37,11 @@ By excluding the separately packaged vision component:
 
 ## Validation
 
-The package has been exercised with text-only CPU-based domain inference under a 4 GiB memory limit in the author's test environment.
+The package has been exercised with text-only CPU-based domain inference under a 4 GiB memory pressure in the author's test environment.
 Actual memory consumption and inference performance depend on the host system, runtime and workload.
+
+## Download from Ollama
+https://ollama.com/devarcon/gemma3
 
 ## Usage
 
