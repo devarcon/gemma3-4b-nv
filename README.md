@@ -4,7 +4,7 @@ NV stands for No Vision. A text-only Ollama package of Google's Gemma3:4B model.
 
 ## What is this?
 
-This community package makes Google's original Gemma 3:4B language-model component 
+This community package makes Google's original Gemma3:4B language-model component 
 available for local text-only inference in hardware-constrained environments.
 
 By excluding the separately packaged vision component, it provides an opportunity 
@@ -16,7 +16,7 @@ its underlying model weights and capabilities.
 
 ## What has changed?
 
-- The original Gemma 3:4B language-model GGUF is included without modification.
+- The original Gemma3:4B language-model GGUF is included without modification.
 - The separately packaged vision component is excluded from this Ollama package.
 - The Ollama Modelfile provides the packaging and prompt-template configuration for text-only inference.
 
@@ -53,7 +53,7 @@ ollama run devarcon/gemma3:4b-nv
 
 ## Attribution
 
-Gemma 3:4B is Google's model. This is an independent Ollama packaging of its original language-model component.
+Gemma3:4B is Google's model. This is an independent Ollama packaging of its original language-model component.
 
 This package is not an official Google release and is not endorsed by Google.
 
