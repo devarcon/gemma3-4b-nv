@@ -40,6 +40,9 @@ By excluding the separately packaged vision component:
 The package has been exercised with text-only CPU-based domain inference under a 4 GiB memory limit in the author's test environment.
 Actual memory consumption and inference performance depend on the host system, runtime and workload.
 
+## Download from Ollama
+https://ollama.com/devarcon/gemma3
+
 ## Usage
 
 ```bash
