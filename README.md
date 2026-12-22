@@ -37,7 +37,7 @@ By excluding the separately packaged vision component:
 
 ## Validation
 
-The package has been exercised with text-only CPU-based domain inference under a 4 GiB memory pressure in the author's test environment.
+The package has been exercised with text-only CPU-based domain inference under a 4 GiB memory ceiling in the author's test environment.
 Actual memory consumption and inference performance depend on the host system, runtime and workload.
 
 ## Download from Ollama
