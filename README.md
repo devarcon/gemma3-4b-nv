@@ -62,7 +62,7 @@ This package is not an official Google release and is not endorsed by Google.
 Gemma is subject to Google's Gemma Terms of Use, including the incorporated Gemma Prohibited Use Policy.
 
 - [Gemma Terms of Use](https://gemma.ai/resources/terms/)
-- [Gemma Prohibited Use Policy](https://gemma.ai/resources/prohibited-use)
+- [Gemma Prohibited Use](https://gemma.ai/resources/prohibited-use)
 
 See the accompanying Notice and inspect the complete Gemma Terms of Use and distribution information embedded in the model using:
 
